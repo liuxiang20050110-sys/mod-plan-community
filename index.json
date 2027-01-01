@@ -11,8 +11,8 @@
       "description": "官方基础示例 · 每天一个写作任务，连续 7 天",
       "file": "mods/novel-writing.mod",
       "sourceKind": "OFFICIAL_CURATED",
-      "checksumSha256": "1633c16f6b00d09e52624c889bf6817fda5f90e67027bd0d33d3be1707291cc7",
-      "sizeBytes": 534151,
+      "checksumSha256": "f208ba4654d01776738dda1a89d028fead9542efdf3bd33e75c3c52b905571b0",
+      "sizeBytes": 535502,
       "minAppVersion": "1.0.0",
       "schemaVersion": 1
     },
@@ -25,8 +25,8 @@
       "description": "可选进阶示例 · 30 天 × 3 任务 · 含专属素材库与每日指南",
       "file": "mods/novel-30day.mod",
       "sourceKind": "OFFICIAL_CURATED",
-      "checksumSha256": "e0bb2a4ac03c6dc24b618ee157cf1218a1449cdf9def6c274c795d90ef5f3294",
-      "sizeBytes": 1322478,
+      "checksumSha256": "3460f0df3ec4576a62af2ad4612b93be4b13db972fc2a042e0bdbe7be8b758e9",
+      "sizeBytes": 1323829,
       "minAppVersion": "1.0.0",
       "schemaVersion": 1
     },
@@ -39,8 +39,8 @@
       "description": "官方基础示例 · 按星期几排课（周三开始当天练对应部位）",
       "file": "mods/gym-workout.mod",
       "sourceKind": "OFFICIAL_CURATED",
-      "checksumSha256": "1166ab91fde95de606005c364e947231d6ac05de47990212a2fd59015a4f3cc4",
-      "sizeBytes": 1552132,
+      "checksumSha256": "5e8663f2ff3df32454fd91e2910d59f609a2bafeb667e03f1611ce1ba608ea8f",
+      "sizeBytes": 1553483,
       "minAppVersion": "1.0.0",
       "schemaVersion": 1
     },
@@ -53,8 +53,8 @@
       "description": "官方示例 · 7 天 × 4 核心动作，附 3:4 解剖教学图解与每日指南",
       "file": "mods/fitness-plan.mod",
       "sourceKind": "OFFICIAL_CURATED",
-      "checksumSha256": "02db960678c0ee1e36133448049efde5b8da919f5f129f76da6ba101980b2f28",
-      "sizeBytes": 2735089,
+      "checksumSha256": "3f5bc41fad4bcf2da7e8dfda04e6e1332cedd72a44009bb7574adc9a671e7af8",
+      "sizeBytes": 2736440,
       "minAppVersion": "1.0.0",
       "schemaVersion": 1
     },
@@ -67,8 +67,8 @@
       "description": "了解 .mod 结构的最小样本，适合作者入门参考",
       "file": "mods/minimal-example.mod",
       "sourceKind": "OFFICIAL_CURATED",
-      "checksumSha256": "c43d25be55400cf3feb24584ade05d89b893fe366968ccce89f22d8f47174d50",
-      "sizeBytes": 25346,
+      "checksumSha256": "4b40d6d4adfe97ab43d5f7645109c5f2a199721201fb9980bc4e288d29ac0b49",
+      "sizeBytes": 26697,
       "minAppVersion": "1.0.0",
       "schemaVersion": 1
     },
@@ -81,8 +81,8 @@
       "description": "制作自己的 mod 的标准起点，内置 AI 指南",
       "file": "mods/mod-plan-template.mod",
       "sourceKind": "OFFICIAL_CURATED",
-      "checksumSha256": "c13df20949739fdb421938ceace40f55d06f0e139ca92a0e20585cbb11e5102b",
-      "sizeBytes": 842634,
+      "checksumSha256": "fd6de2bcfec76d5446ee78324e690419a886a8b4d9cc0434d5cbbec60c39cdad",
+      "sizeBytes": 843985,
       "minAppVersion": "1.0.0",
       "schemaVersion": 1
     }
