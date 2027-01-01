@@ -1,7 +1,4 @@
-name: Process mod share (approved)
-
-# PR 审核流阶段 1 自动化：维护者审核通过后给分享 Issue 打 approved 标签，
-# 本工作流自动下载附件、校验 SHA-256 与 manifest、更新 index.json、提交并关闭 Issue。
+name: Process mod share (approved / withdrawn)
 
 on:
   issues:
@@ -17,13 +14,13 @@ concurrency:
 
 jobs:
   publish:
-    if: github.event.label.name == 'approved'
+    if: contains(fromJSON('["approved","withdrawn"]'), github.event.label.name)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Publish approved mod
+      - name: Publish or withdraw mod
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
+          LABEL_NAME: ${{ github.event.label.name }}
         run: python3 .github/scripts/process_share.py
