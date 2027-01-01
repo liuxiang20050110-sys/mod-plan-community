@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用问题 / 反馈
+    url: https://github.com/liuxiang20050110-sys/mod-plan/issues
+    about: 应用本身的 bug 与功能建议请到主仓库反馈
