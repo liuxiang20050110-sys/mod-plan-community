@@ -43,7 +43,7 @@ def giscus_widget(cfg):
 <script src="https://giscus.app/client.js"
   data-repo="liuxiang20050110-sys/mod-plan-community"
   data-repo-id="{esc(rid)}"
-  data-category="General"
+  data-category="{esc(cfg.get('category', 'General'))}"
   data-category-id="{esc(cid)}"
   data-mapping="pathname"
   data-strict="0"
@@ -55,9 +55,8 @@ def giscus_widget(cfg):
   crossorigin="anonymous" async></script></div>"""
 
 
-def main():
-    idx = Path("index.json")
-    doc = json.loads(idx.read_text(encoding="utf-8"))
+def main(doc=None):
+    doc = doc if doc is not None else json.loads(Path("index.json").read_text(encoding="utf-8"))
     cfg = json.loads(GISCUS_CFG.read_text(encoding="utf-8")) if GISCUS_CFG.is_file() else {}
     mods = [m for m in doc.get("mods", []) if not m.get("withdrawn")]
     site = Path("site")
