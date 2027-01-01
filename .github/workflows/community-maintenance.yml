@@ -1,0 +1,26 @@
+name: Community maintenance (counts + index guard + pages)
+
+on:
+  schedule:
+    - cron: '17 * * * *'   # 每小时第 17 分钟聚合一次匿名收藏计数
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: community-maintenance
+  cancel-in-progress: false
+
+jobs:
+  maintain:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate current index
+        run: python3 .github/scripts/validate_index.py
+      - name: Refresh favorite counts & rebuild pages
+        env:
+          FAVORITE_WORKER_URL: ${{ secrets.FAVORITE_WORKER_URL }}
+          FAVORITE_COUNT_TOKEN: ${{ secrets.FAVORITE_COUNT_TOKEN }}
+        run: python3 .github/scripts/favorite_aggregate.py
