@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2027-01-01",
+  "schemaVersion": 2,
+  "updatedAt": "2027-01-02",
   "mods": [
     {
       "remoteId": "novel-writing",
@@ -14,7 +14,17 @@
       "checksumSha256": "f208ba4654d01776738dda1a89d028fead9542efdf3bd33e75c3c52b905571b0",
       "sizeBytes": 535502,
       "minAppVersion": "1.0.0",
-      "schemaVersion": 1
+      "schemaVersion": 1,
+      "tags": [
+        "写作",
+        "7天",
+        "官方示例"
+      ],
+      "publishedAt": "2026-12-20",
+      "category": "writing",
+      "favoriteCount": 0,
+      "withdrawn": false,
+      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/novel-writing/"
     },
     {
       "remoteId": "novel-30day",
@@ -28,7 +38,18 @@
       "checksumSha256": "3460f0df3ec4576a62af2ad4612b93be4b13db972fc2a042e0bdbe7be8b758e9",
       "sizeBytes": 1323829,
       "minAppVersion": "1.0.0",
-      "schemaVersion": 1
+      "schemaVersion": 1,
+      "tags": [
+        "写作",
+        "30天",
+        "进阶",
+        "素材库"
+      ],
+      "publishedAt": "2026-12-28",
+      "category": "writing",
+      "favoriteCount": 0,
+      "withdrawn": false,
+      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/novel-30day/"
     },
     {
       "remoteId": "gym-workout",
@@ -42,7 +63,17 @@
       "checksumSha256": "5e8663f2ff3df32454fd91e2910d59f609a2bafeb667e03f1611ce1ba608ea8f",
       "sizeBytes": 1553483,
       "minAppVersion": "1.0.0",
-      "schemaVersion": 1
+      "schemaVersion": 1,
+      "tags": [
+        "健身",
+        "按星期几",
+        "官方示例"
+      ],
+      "publishedAt": "2026-12-22",
+      "category": "fitness",
+      "favoriteCount": 0,
+      "withdrawn": false,
+      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/gym-workout/"
     },
     {
       "remoteId": "fitness-plan",
@@ -56,7 +87,17 @@
       "checksumSha256": "3f5bc41fad4bcf2da7e8dfda04e6e1332cedd72a44009bb7574adc9a671e7af8",
       "sizeBytes": 2736440,
       "minAppVersion": "1.0.0",
-      "schemaVersion": 1
+      "schemaVersion": 1,
+      "tags": [
+        "健身",
+        "教学图解",
+        "7天"
+      ],
+      "publishedAt": "2026-12-26",
+      "category": "fitness",
+      "favoriteCount": 0,
+      "withdrawn": false,
+      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/fitness-plan/"
     },
     {
       "remoteId": "minimal-example",
@@ -70,7 +111,17 @@
       "checksumSha256": "4b40d6d4adfe97ab43d5f7645109c5f2a199721201fb9980bc4e288d29ac0b49",
       "sizeBytes": 26697,
       "minAppVersion": "1.0.0",
-      "schemaVersion": 1
+      "schemaVersion": 1,
+      "tags": [
+        "入门",
+        "极简",
+        "官方示例"
+      ],
+      "publishedAt": "2026-12-18",
+      "category": "starter",
+      "favoriteCount": 0,
+      "withdrawn": false,
+      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/minimal-example/"
     },
     {
       "remoteId": "template",
@@ -84,7 +135,17 @@
       "checksumSha256": "fd6de2bcfec76d5446ee78324e690419a886a8b4d9cc0434d5cbbec60c39cdad",
       "sizeBytes": 843985,
       "minAppVersion": "1.0.0",
-      "schemaVersion": 1
+      "schemaVersion": 1,
+      "tags": [
+        "样板",
+        "AI生成",
+        "入门"
+      ],
+      "publishedAt": "2026-12-15",
+      "category": "sample",
+      "favoriteCount": 0,
+      "withdrawn": false,
+      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/template/"
     }
   ]
 }
