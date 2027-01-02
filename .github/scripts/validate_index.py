@@ -62,6 +62,16 @@ def check(path: str = "index.json") -> int:
             errors.append(f"{tag}: file 路径非法")
         elif not rel.is_file():
             errors.append(f"{tag}: 文件不存在 ({rel})")
+        cov = m.get("cover")
+        if cov is not None:
+            if not isinstance(cov, str) or not cov.strip():
+                errors.append(f"{tag}: cover 必须是非空字符串")
+            else:
+                crel = Path(cov.strip())
+                if crel.is_absolute() or ".." in crel.parts:
+                    errors.append(f"{tag}: cover 路径非法")
+                elif not crel.is_file():
+                    errors.append(f"{tag}: cover 文件不存在 ({crel})")
     if errors:
         print("索引校验失败：")
         for e in errors[:20]:
