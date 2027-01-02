@@ -72,6 +72,27 @@ def check(path: str = "index.json") -> int:
                     errors.append(f"{tag}: cover 路径非法")
                 elif not crel.is_file():
                     errors.append(f"{tag}: cover 文件不存在 ({crel})")
+        # v1.13.3：截图数组（1-6 个相对路径，文件需存在）与更新日志（非空字符串数组）
+        shots = m.get("screenshots")
+        if shots is not None:
+            if not isinstance(shots, list) or not shots or len(shots) > 6:
+                errors.append(f"{tag}: screenshots 必须是 1-6 项的数组")
+            else:
+                for s in shots:
+                    if not isinstance(s, str) or not s.strip():
+                        errors.append(f"{tag}: screenshots 项必须是非空字符串")
+                        continue
+                    srel = Path(s.strip())
+                    if srel.is_absolute() or ".." in srel.parts:
+                        errors.append(f"{tag}: screenshots 路径非法 ({s})")
+                    elif not srel.is_file():
+                        errors.append(f"{tag}: screenshot 文件不存在 ({srel})")
+        cl = m.get("changelog")
+        if cl is not None:
+            if not isinstance(cl, list) or not cl:
+                errors.append(f"{tag}: changelog 必须是非空数组")
+            elif any(not isinstance(x, str) or not x.strip() for x in cl):
+                errors.append(f"{tag}: changelog 每项必须是非空字符串")
     if errors:
         print("索引校验失败：")
         for e in errors[:20]:
