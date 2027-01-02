@@ -24,7 +24,8 @@
       "category": "writing",
       "favoriteCount": 0,
       "withdrawn": false,
-      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/novel-writing/"
+      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/novel-writing/",
+      "cover": "covers/novel-writing.png"
     },
     {
       "remoteId": "novel-30day",
@@ -49,7 +50,8 @@
       "category": "writing",
       "favoriteCount": 0,
       "withdrawn": false,
-      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/novel-30day/"
+      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/novel-30day/",
+      "cover": "covers/novel-30day.jpg"
     },
     {
       "remoteId": "gym-workout",
@@ -73,7 +75,8 @@
       "category": "fitness",
       "favoriteCount": 0,
       "withdrawn": false,
-      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/gym-workout/"
+      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/gym-workout/",
+      "cover": "covers/gym-workout.png"
     },
     {
       "remoteId": "fitness-plan",
@@ -97,7 +100,8 @@
       "category": "fitness",
       "favoriteCount": 0,
       "withdrawn": false,
-      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/fitness-plan/"
+      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/fitness-plan/",
+      "cover": "covers/fitness-plan.jpg"
     },
     {
       "remoteId": "minimal-example",
@@ -145,7 +149,8 @@
       "category": "sample",
       "favoriteCount": 0,
       "withdrawn": false,
-      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/template/"
+      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/template/",
+      "cover": "covers/template.png"
     }
   ]
 }
