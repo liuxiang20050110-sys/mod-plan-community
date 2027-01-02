@@ -25,7 +25,15 @@
       "favoriteCount": 0,
       "withdrawn": false,
       "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/novel-writing/",
-      "cover": "covers/novel-writing.png"
+      "cover": "covers/novel-writing.png",
+      "changelog": [
+        "新增 7 天节奏提示与封面素材",
+        "首个上架版本"
+      ],
+      "screenshots": [
+        "screenshots/novel-writing-1.png",
+        "screenshots/novel-writing-2.png"
+      ]
     },
     {
       "remoteId": "novel-30day",
@@ -51,7 +59,16 @@
       "favoriteCount": 0,
       "withdrawn": false,
       "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/novel-30day/",
-      "cover": "covers/novel-30day.jpg"
+      "cover": "covers/novel-30day.jpg",
+      "changelog": [
+        "补充素材库图解与第 4 周复盘页",
+        "首个上架版本"
+      ],
+      "screenshots": [
+        "screenshots/novel-30day-1.jpg",
+        "screenshots/novel-30day-2.jpg",
+        "screenshots/novel-30day-3.jpg"
+      ]
     },
     {
       "remoteId": "gym-workout",
@@ -76,7 +93,15 @@
       "favoriteCount": 0,
       "withdrawn": false,
       "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/gym-workout/",
-      "cover": "covers/gym-workout.png"
+      "cover": "covers/gym-workout.png",
+      "changelog": [
+        "按星期几的训练分组排版优化",
+        "首个上架版本"
+      ],
+      "screenshots": [
+        "screenshots/gym-workout-1.png",
+        "screenshots/gym-workout-2.png"
+      ]
     },
     {
       "remoteId": "fitness-plan",
@@ -101,7 +126,16 @@
       "favoriteCount": 0,
       "withdrawn": false,
       "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/fitness-plan/",
-      "cover": "covers/fitness-plan.jpg"
+      "cover": "covers/fitness-plan.jpg",
+      "changelog": [
+        "新增教学图解素材",
+        "首个上架版本"
+      ],
+      "screenshots": [
+        "screenshots/fitness-plan-1.jpg",
+        "screenshots/fitness-plan-2.jpg",
+        "screenshots/fitness-plan-3.jpg"
+      ]
     },
     {
       "remoteId": "minimal-example",
@@ -125,7 +159,10 @@
       "category": "starter",
       "favoriteCount": 0,
       "withdrawn": false,
-      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/minimal-example/"
+      "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/minimal-example/",
+      "changelog": [
+        "首个上架版本"
+      ]
     },
     {
       "remoteId": "template",
@@ -150,7 +187,14 @@
       "favoriteCount": 0,
       "withdrawn": false,
       "detailUrl": "https://liuxiang20050110-sys.github.io/mod-plan-community/mods/template/",
-      "cover": "covers/template.png"
+      "cover": "covers/template.png",
+      "changelog": [
+        "AI 生成指引升级（AI_GUIDE.md）",
+        "首个上架版本"
+      ],
+      "screenshots": [
+        "screenshots/template-1.png"
+      ]
     }
   ]
 }
